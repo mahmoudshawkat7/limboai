@@ -20,6 +20,8 @@ import sys
 import getopt
 
 
+import utils.transport
+import utils.session
 def usage():
     print(__doc__.strip())
 
